@@ -1,6 +1,6 @@
 {
   "name": "moberg-plugins",
-  "description": "Moberg d.o.o. Claude Code plugins — the MTK engineering toolkit, the work-tree CLI (work / wd), the DocuMe docs lifecycle, and the agentic-coach session coach",
+  "description": "Moberg d.o.o. Claude Code plugins — the MTK engineering toolkit, Dirigent (dirigent / dg), the DocuMe docs lifecycle, and the agentic-coach session coach",
   "owner": {
     "name": "Moberg HR",
     "url": "https://github.com/moberghr"
@@ -20,12 +20,24 @@
       }
     },
     {
-      "name": "work-tree",
-      "description": "Skills for the work-tree CLI — wd-review drives interactive `wd -c` browser diff reviews",
+      "name": "dirigent",
+      "description": "Skills for Dirigent — dg-review drives interactive `dg -c` browser diff reviews; dirigent-sessions reads and cleans up your sessions as data; dirigent-plan writes a plan for review in the Plan tab",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/moberghr/cli-work-tree-manager",
-        "path": "plugins/work-tree"
+        "url": "https://github.com/moberghr/dirigent",
+        "path": "plugins/dirigent"
+      },
+      "category": "productivity",
+      "tags": ["git", "worktree", "diff", "review"]
+    },
+    {
+      "name": "work-tree",
+      "description": "The Dirigent plugin under its old name, kept for Dirigent 3.0.3 and older; newer versions install `dirigent` and remove this one",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/moberghr/dirigent",
+        "path": "plugins/work-tree",
+        "ref": "v3.0.3"
       },
       "category": "productivity",
       "tags": ["git", "worktree", "diff", "review"]
